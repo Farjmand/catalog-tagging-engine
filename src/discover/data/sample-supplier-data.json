@@ -1,0 +1,42 @@
+[
+  {
+    "sku": "SKU-3301",
+    "rawProductName": "mens jkt navy blue sz M",
+    "supplierDescription": "Water resistant jacket, navy, mens, mid weight, zip front",
+    "price": 89.99,
+    "categoryRaw": "outerwear",
+    "material": "polyester blend"
+  },
+  {
+    "sku": "SKU-3302",
+    "rawProductName": "ceramic mug 350ml wht",
+    "supplierDescription": "plain white ceramic mug, dishwasher safe, 350ml capacity",
+    "price": 12.50,
+    "categoryRaw": "kitchen/drinkware",
+    "material": "ceramic"
+  },
+  {
+    "sku": "SKU-3303",
+    "rawProductName": "wmns runnign shoe blk/pnk 38",
+    "supplierDescription": "Women's running shoe, black and pink, EU size 38, breathable mesh upper",
+    "price": 64.00,
+    "categoryRaw": "footwear",
+    "material": "mesh/rubber"
+  },
+  {
+    "sku": "SKU-3304",
+    "rawProductName": "led desk lamp adjustable",
+    "supplierDescription": "Adjustable LED desk lamp, 3 brightness settings, USB powered",
+    "price": 24.99,
+    "categoryRaw": "home/lighting",
+    "material": "plastic/metal"
+  },
+  {
+    "sku": "SKU-3305",
+    "rawProductName": "kids backpak 15L blue/grn",
+    "supplierDescription": "Kids backpack, 15 liter, blue and green, padded straps",
+    "price": 21.75,
+    "categoryRaw": "bags",
+    "material": "nylon"
+  }
+]
